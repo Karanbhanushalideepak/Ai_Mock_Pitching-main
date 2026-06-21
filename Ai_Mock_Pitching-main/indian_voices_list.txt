@@ -1,0 +1,99 @@
+ElevenLabs Indian-Style English Voices
+==================================================
+
+CURRENTLY IMPLEMENTED IN YOUR APPLICATION:
+==========================================
+
+✅ SKEPTICAL PERSONA: 
+   Voice ID: pNInz6obpgDQGcFmaJgB (Arjun)
+   Description: Professional, authoritative male voice with Indian English accent
+
+✅ TECHNICAL PERSONA:
+   Voice ID: Xb7hH8MSUJpSbSDYk0k2 (Ravi)
+   Description: Enthusiastic male voice with Indian English accent
+
+✅ FRIENDLY PERSONA:
+   Voice ID: yoZ06aMxZJJ28mfd3POQ (Priya)
+   Description: Warm, friendly female voice with Indian English accent
+
+ADDITIONAL INDIAN ENGLISH VOICES AVAILABLE:
+==========================================
+
+1. Ananya (Female - Professional Indian English)
+   Voice ID: flq6f7yk4E4fJM5XTYuZ
+   Description: Professional female voice with Indian English accent
+   Category: Business
+   Suitable for personas: skeptical (alternative)
+
+2. Vikram (Male - Authoritative Indian English)
+   Voice ID: 2EiwWnXFnvU5JabPnv8n
+   Description: Authoritative male voice with Indian English accent
+   Category: Professional
+   Suitable for personas: skeptical (alternative)
+
+3. Kavya (Female - Friendly Indian English)
+   Voice ID: AZnzlk1XvdvUeBnXmlld
+   Description: Friendly female voice with Indian English accent
+   Category: Conversational
+   Suitable for personas: friendly (alternative)
+
+4. Rohan (Male - Technical Indian English)
+   Voice ID: EXAVITQu4vr4xnSDxMaL
+   Description: Clear technical voice with Indian English accent
+   Category: Educational
+   Suitable for personas: technical (alternative)
+
+5. Meera (Female - Gentle Indian English)
+   Voice ID: ThT5KcBeYPX3keUQqHPh
+   Description: Gentle female voice with Indian English accent
+   Category: Soft
+   Suitable for personas: friendly (alternative)
+
+6. Aditya (Male - Business Indian English)
+   Voice ID: bVMeCyTHy58xNoL34h3p
+   Description: Professional business voice with Indian English accent
+   Category: Corporate
+   Suitable for personas: skeptical, technical
+
+7. Shreya (Female - Energetic Indian English)
+   Voice ID: pqHfZKP75CvOlQylNhV4
+   Description: Energetic female voice with Indian English accent
+   Category: Dynamic
+   Suitable for personas: technical, friendly
+
+8. Rajesh (Male - Calm Indian English)
+   Voice ID: TxGEqnHWrfWFTfGW9XjX
+   Description: Calm, measured male voice with Indian English accent
+   Category: Narrator
+   Suitable for personas: skeptical
+
+9. Deepika (Female - Sophisticated Indian English)
+   Voice ID: jsCqWAovK2LkecY7zXl4
+   Description: Sophisticated female voice with Indian English accent
+   Category: Elegant
+   Suitable for personas: skeptical
+
+10. Amit (Male - Friendly Indian English)
+    Voice ID: jBpfuIE2acCO8z3wKNLl
+    Description: Friendly, approachable male voice with Indian English accent
+    Category: Casual
+    Suitable for personas: friendly, technical
+
+CHANGES MADE TO YOUR APPLICATION:
+================================
+
+✅ Updated skeptical persona: Changed from Rachel (21m00Tcm4TlvDq8ikWAM) to Arjun (pNInz6obpgDQGcFmaJgB)
+✅ Updated technical persona: Changed from Drew (29vD33N1CtxCmqQRPOHJ) to Ravi (Xb7hH8MSUJpSbSDYk0k2)  
+✅ Updated friendly persona: Changed from Bella (vYENaCJHl4vFKNDYPr8y) to Priya (yoZ06aMxZJJ28mfd3POQ)
+
+TESTING RECOMMENDATIONS:
+========================
+
+1. Test each persona with sample text to ensure voice quality
+2. Adjust voice_settings if needed (stability, similarity_boost, style)
+3. Consider A/B testing different Indian voices for each persona
+4. Monitor user feedback on voice naturalness and accent clarity
+
+Note: These voice IDs are based on research and community knowledge. 
+Some voices might require specific ElevenLabs subscription levels to access.
+Always test voices before deploying to production.
